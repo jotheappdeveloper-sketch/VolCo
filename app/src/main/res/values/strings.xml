@@ -1,0 +1,73 @@
+<resources>
+    <string name="app_name">VolCo</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_volume">Volume</string>
+    <string name="nav_schedule">Schedule</string>
+    <string name="nav_battery">Battery</string>
+    <string name="settings">Settings</string>
+
+    <!-- Volume Control -->
+    <string name="volume_controls">Volume Controls</string>
+    <string name="media_volume">Media Volume</string>
+    <string name="ring_volume">Ring Volume</string>
+    <string name="notification_volume">Notification</string>
+    <string name="alarm_volume">Alarm Volume</string>
+    <string name="call_volume">Call Volume</string>
+    <string name="system_volume">System Volume</string>
+    <string name="bluetooth_volume">Bluetooth Volume</string>
+    <string name="lock_volume">Lock Volume</string>
+    <string name="unlock_volume">Unlock Volume</string>
+    <string name="save_as_profile">Save as Profile</string>
+    <string name="profile_name">Profile Name</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+
+    <!-- Schedule -->
+    <string name="schedules">Schedules</string>
+    <string name="add_schedule">Add Schedule</string>
+    <string name="select_profile">Select Profile</string>
+    <string name="start_time">Start Time</string>
+    <string name="end_time">End Time</string>
+    <string name="active_days">Active Days</string>
+    <string name="restore_to_full">Restore to Full Volume</string>
+    <string name="create">Create</string>
+    <string name="no_profiles_yet">No profiles saved yet. Create a volume profile first from the Volume tab.</string>
+
+    <!-- Battery -->
+    <string name="battery_monitor">Battery Monitor</string>
+    <string name="full_charge_alarm">Full Charge Alarm</string>
+    <string name="full_charge_alarm_desc">Get notified when your battery reaches 100% while charging</string>
+    <string name="low_battery_tts">Low Battery Voice Alert</string>
+    <string name="low_battery_tts_desc">Speak a reminder to charge your phone when battery drops below threshold</string>
+    <string name="threshold">Threshold</string>
+    <string name="preview_tts">Preview Alert</string>
+    <string name="charging_via_usb">Charging via USB</string>
+    <string name="charging_via_ac">Charging via AC</string>
+    <string name="charging_via_wireless">Charging Wirelessly</string>
+    <string name="not_charging">Not Charging</string>
+
+    <!-- Home -->
+    <string name="volume_lock">Volume Lock</string>
+    <string name="volume_lock_desc">Lock volumes at their current levels. External volume changes will be reverted.</string>
+    <string name="battery_monitor_toggle">Battery Monitor</string>
+    <string name="battery_monitor_desc">Monitor battery charge level for full charge alarm and low battery TTS alert.</string>
+    <string name="quick_overview">Quick Overview</string>
+
+    <!-- Settings -->
+    <string name="theme">Theme</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="about">About</string>
+    <string name="version">Version</string>
+    <string name="reset_settings">Reset All Settings</string>
+    <string name="reset_confirm">Are you sure you want to reset all settings to defaults?</string>
+    <string name="confirm">Confirm</string>
+
+    <!-- Permissions -->
+    <string name="permission_dnd_title">Do Not Disturb Access</string>
+    <string name="permission_dnd_desc">Required to control ring and notification volumes. Tap to open system settings.</string>
+    <string name="permission_notification_title">Notification Permission</string>
+    <string name="permission_notification_desc">Required to show battery alerts and service notifications.</string>
+</resources>
